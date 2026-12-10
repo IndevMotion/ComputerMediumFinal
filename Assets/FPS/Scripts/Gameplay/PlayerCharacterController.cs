@@ -230,7 +230,7 @@ namespace Unity.FPS.Gameplay
         void HandleSpeedBoost()
         {
             if (Keyboard.current != null &&
-                Keyboard.current.fKey.wasPressedThisFrame &&
+                Keyboard.current.vKey.wasPressedThisFrame &&
                 Time.time >= m_SpeedBoostCooldownEndTime &&
                 !IsSpeedBoostActive)
             {
