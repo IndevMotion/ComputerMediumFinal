@@ -2,9 +2,12 @@ CompMediumFinal - Unity FPS Microgame Mod
 Team Members
 Harrison Collier
 Constantino Frangos (GitHub: Tino-The-Artist)
-Playthrough Video
 
-[PASTE YOUTUBE / GOOGLE DRIVE / VIMEO LINK HERE]
+
+Playthrough Video:
+
+https://youtu.be/wCE5hAyFQfU
+
 
 
 Download:
